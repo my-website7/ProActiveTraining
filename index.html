@@ -157,6 +157,17 @@
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
             border-color: rgba(59, 130, 246, 0.3);
         }
+
+        .logo-fallback {
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+            border-radius: 0.5rem;
+        }
     </style>
 </head>
 
@@ -184,7 +195,10 @@
                     <div class="flex items-center ml-4">
                         <div class="relative">
                             <div class="w-14 h-14 ml-3 relative">
-                                <img src="https://www2.0zz0.com/2025/09/06/08/229977529.jpg" alt="برواكتيف للاستشارات والتدريب" class="w-full h-full object-contain rounded-lg">
+                                <img src="https://www2.0zz0.com/2025/09/06/08/229977529.jpg" 
+                                     alt="برواكتيف للاستشارات والتدريب" 
+                                     class="w-full h-full object-contain rounded-lg"
+                                     onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'logo-fallback\'><i class=\'fas fa-shield-alt text-2xl\'></i></div>';">
                             </div>
                         </div>
                         <div>
@@ -728,8 +742,6 @@
         </div>
     </section>
 
-
-
     <!-- Enhanced Contact Section with Map -->
     <section id="contact" class="section-divider py-24 bg-gradient-to-br from-slate-50 to-blue-50 dark:from-slate-900 dark:to-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -757,7 +769,7 @@
                             </div>
                             <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">واتساب فوري</h3>
                             <p class="text-slate-600 dark:text-slate-300 mb-4">للاستفسارات والحجز السريع</p>
-                            <p class="text-lg font-bold text-success-600 mb-6">+971 50 516 2658</p>
+                            <p class="text-lg font-bold text-success-600 mb-6">+971 50 380 1561</p>
                             <button onclick="openWhatsApp()" class="w-full bg-gradient-to-r from-success-600 to-success-700 hover:from-success-700 hover:to-success-800 text-white py-3 px-6 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl">
                                 <i class="fab fa-whatsapp ml-2"></i>
                                 ابدأ المحادثة
@@ -772,10 +784,10 @@
                             </div>
                             <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">اتصال مباشر</h3>
                             <div class="text-slate-600 dark:text-slate-300 mb-4">
-                                <p class="mb-2 font-semibold text-lg text-brand-600">+971 2 550 2038</p>
+                                <p class="mb-2 font-semibold text-lg text-brand-600">+971 50 380 1561</p>
                                 <p class="text-sm">متاح 24/7</p>
                             </div>
-                            <button onclick="window.open('tel:+97125502038')" class="w-full bg-gradient-to-r from-brand-600 to-brand-700 hover:from-brand-700 hover:to-brand-800 text-white py-3 px-6 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl">
+                            <button onclick="window.open('tel:+971503801561')" class="w-full bg-gradient-to-r from-brand-600 to-brand-700 hover:from-brand-700 hover:to-brand-800 text-white py-3 px-6 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl">
                                 <i class="fas fa-phone ml-2"></i>
                                 اتصل الآن
                             </button>
@@ -789,10 +801,10 @@
                             </div>
                             <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">البريد الإلكتروني</h3>
                             <div class="text-slate-600 dark:text-slate-300 mb-4">
-                                <p class="mb-2 font-semibold text-accent-600">afkar.rashed@proactivetraining.ae</p>
+                                <p class="mb-2 font-semibold text-accent-600">info.uae@proactivetraining.ae</p>
                                 <p class="text-sm">رد خلال 24 ساعة</p>
                             </div>
-                            <button onclick="window.open('mailto:afkar.rashed@proactivetraining.ae')" class="w-full bg-gradient-to-r from-accent-600 to-accent-700 hover:from-accent-700 hover:to-accent-800 text-white py-3 px-6 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl">
+                            <button onclick="window.open('mailto:info.uae@proactivetraining.ae')" class="w-full bg-gradient-to-r from-accent-600 to-accent-700 hover:from-accent-700 hover:to-accent-800 text-white py-3 px-6 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl">
                                 <i class="fas fa-envelope ml-2"></i>
                                 أرسل إيميل
                             </button>
@@ -919,7 +931,10 @@
                 <div class="md:col-span-2">
                     <div class="flex items-center mb-8">
                         <div class="w-16 h-16 ml-4">
-                            <img src="https://www2.0zz0.com/2025/09/06/08/229977529.jpg" alt="برواكتيف للاستشارات والتدريب" class="w-full h-full object-contain rounded-lg">
+                            <img src="https://www2.0zz0.com/2025/09/06/08/229977529.jpg" 
+                                 alt="برواكتيف للاستشارات والتدريب" 
+                                 class="w-full h-full object-contain rounded-lg"
+                                 onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'logo-fallback\'><i class=\'fas fa-shield-alt text-2xl\'></i></div>';">
                         </div>
                         <div>
                             <h3 class="text-2xl font-bold mb-2">برواكتيف للاستشارات والتدريب</h3>
@@ -941,7 +956,7 @@
                         <a href="#" class="group w-12 h-12 glass-morphism rounded-xl flex items-center justify-center hover:bg-brand-600 transition-all duration-300 transform hover:scale-110">
                             <i class="fab fa-instagram text-lg group-hover:text-white"></i>
                         </a>
-                        <a href="https://wa.me/971505162658" class="group w-12 h-12 glass-morphism rounded-xl flex items-center justify-center hover:bg-success-600 transition-all duration-300 transform hover:scale-110">
+                        <a href="https://wa.me/971503801561" class="group w-12 h-12 glass-morphism rounded-xl flex items-center justify-center hover:bg-success-600 transition-all duration-300 transform hover:scale-110">
                             <i class="fab fa-whatsapp text-lg group-hover:text-white"></i>
                         </a>
                     </div>
@@ -968,18 +983,8 @@
                                 <i class="fas fa-phone text-brand-400"></i>
                             </div>
                             <div>
-                                <p class="text-white font-semibold">+971 50 516 2658</p>
+                                <p class="text-white font-semibold">+971 50 380 1561</p>
                                 <p class="text-slate-400 text-sm">واتساب - متاح 24/7</p>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start">
-                            <div class="w-10 h-10 bg-brand-600/20 rounded-lg flex items-center justify-center ml-3 mt-1">
-                                <i class="fas fa-phone text-brand-400"></i>
-                            </div>
-                            <div>
-                                <p class="text-white font-semibold">+971 2 550 2038</p>
-                                <p class="text-slate-400 text-sm">اتصال مباشر</p>
                             </div>
                         </div>
                         
@@ -988,7 +993,7 @@
                                 <i class="fas fa-envelope text-success-400"></i>
                             </div>
                             <div>
-                                <p class="text-white font-semibold">afkar.rashed@proactivetraining.ae</p>
+                                <p class="text-white font-semibold">info.uae@proactivetraining.ae</p>
                                 <p class="text-slate-400 text-sm">البريد الإلكتروني</p>
                             </div>
                         </div>
@@ -1010,7 +1015,7 @@
                                     <i class="fab fa-whatsapp ml-1"></i>
                                     واتساب
                                 </button>
-                                <button onclick="window.open('tel:+97125502038')" class="flex-1 bg-brand-600/20 hover:bg-brand-600 text-brand-300 hover:text-white py-2 px-4 rounded-lg transition-all duration-300 text-center">
+                                <button onclick="window.open('tel:+971503801561')" class="flex-1 bg-brand-600/20 hover:bg-brand-600 text-brand-300 hover:text-white py-2 px-4 rounded-lg transition-all duration-300 text-center">
                                     <i class="fas fa-phone ml-1"></i>
                                     اتصال
                                 </button>
@@ -1208,9 +1213,9 @@
             menu.classList.toggle('hidden');
         }
 
-        // Enhanced WhatsApp Functions
+        // Enhanced WhatsApp Functions - Updated with new phone number
         function requestTrainingWhatsApp(courseName) {
-            const phoneNumber = '971505162658';
+            const phoneNumber = '971503801561';
             let message = currentLang === 'ar' 
                 ? 'السلام عليكم ورحمة الله وبركاته\n\n🎯 *طلب حجز دورة تدريبية* 🎯\n\n'
                 : 'Hello,\n\n🎯 *Training Course Booking Request* 🎯\n\n';
@@ -1236,12 +1241,12 @@
                 ? `السلام عليكم ورحمة الله وبركاته،\n\nأرغب في الاستفسار عن دورة ${courseName} والحصول على المعلومات التالية:\n\n• مواعيد الدورة القادمة\n• تكلفة التدريب\n• مكان انعقاد الدورة\n• مدة التدريب\n• متطلبات الحضور\n• نوع الشهادة الممنوحة\n\nالاسم: \nرقم الهاتف: \nالشركة: \nالمسمى الوظيفي: \n\nأرجو التواصل معي في أقرب وقت ممكن.\n\nشكراً لكم.`
                 : `Hello,\n\nI would like to inquire about the ${courseName} course and obtain the following information:\n\n• Upcoming course dates\n• Training cost\n• Course venue\n• Training duration\n• Attendance requirements\n• Type of certificate awarded\n\nName: \nPhone Number: \nCompany: \nJob Title: \n\nPlease contact me at your earliest convenience.\n\nThank you.`;
             
-            const emailUrl = `mailto:afkar.rashed@proactivetraining.ae?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            const emailUrl = `mailto:info.uae@proactivetraining.ae?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
             window.open(emailUrl, '_blank');
         }
 
         function openWhatsApp(courseName = '') {
-            const phoneNumber = '971505162658';
+            const phoneNumber = '971503801561';
             let message = currentLang === 'ar' 
                 ? 'السلام عليكم ورحمة الله وبركاته\n\nأريد الاستفسار عن برامج التدريب في السلامة المهنية'
                 : 'Hello,\n\nI would like to inquire about safety training programs';
@@ -1318,7 +1323,7 @@
             whatsappMessage += `⏰ *${currentLang === 'ar' ? 'وقت الإرسال' : 'Sent at'}:* ${new Date().toLocaleString()}\n`;
             whatsappMessage += `🌐 *${currentLang === 'ar' ? 'المصدر' : 'Source'}:* ProActive Website`;
 
-            const phoneNumber = '971505162658';
+            const phoneNumber = '971503801561';
             const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(whatsappMessage)}`;
             window.open(whatsappUrl, '_blank');
             
@@ -1351,7 +1356,7 @@
             body += `\n${currentLang === 'ar' ? 'التفاصيل' : 'Details'}:\n${formData.message}\n\n`;
             body += `${currentLang === 'ar' ? 'وقت الإرسال' : 'Sent at'}: ${new Date().toLocaleString()}`;
             
-            const emailUrl = `mailto:afkar.rashed@proactivetraining.ae?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            const emailUrl = `mailto:info.uae@proactivetraining.ae?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
             window.open(emailUrl, '_blank');
             
             showModal(
